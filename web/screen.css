@@ -1,0 +1,28 @@
+:root{color-scheme:light;--ink:#142b2a;--muted:#526867;--leaf:#07675c;--line:#d8e1de;--error:#a5351c;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:#f6f8f5;color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+.wrap{width:min(1120px,92%);margin:auto}header,.result,article{background:#fff}
+header{border-bottom:1px solid var(--line)}.bar,.logo,.local,.toolbar,.actions,.intro,.reportbar,footer,.presets{display:flex;align-items:center;gap:12px}
+.bar,.actions,.intro,.reportbar,footer{justify-content:space-between}.bar{height:72px}.logo{font-weight:780;letter-spacing:-.9px;font-size:22px}
+.local{color:var(--leaf);font-weight:550;font-size:13px;gap:8px}i{background:#109782;width:8px;height:8px;border-radius:50%}
+.intro{margin:36px 0 24px;align-items:end;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,3vw,40px);line-height:1.18;letter-spacing:-1.6px}p{color:var(--muted);margin-top:6px}
+h2{font-size:24px;letter-spacing:-.75px}h3{font-size:19px;letter-spacing:-.45px}.presets{gap:8px;flex-wrap:wrap;font-size:13px;font-weight:600}
+button,.upload,select,.toolbar input{font:inherit;color:var(--ink);border:1px solid #cddad6;padding:8px 14px;border-radius:8px;background:#fff}
+button,.upload,select{cursor:pointer}button,.upload{font-size:14px;font-weight:600}button:hover,.upload:hover{background:#f1f6f4;border-color:var(--leaf)}
+button:disabled{opacity:.5;cursor:default}.editors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article,.result{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 3px 9px #1b433402}
+.toolbar{padding:13px 17px;font-weight:650;border-bottom:1px solid var(--line)}.toolbar input{font:600 14px var(--mono);color:var(--leaf);padding:6px 8px;width:74px}
+.upload{margin-left:auto;border:none;color:var(--leaf);padding:5px}.upload input{position:absolute;opacity:0;width:1px;height:1px;clip-path:inset(50%)}
+:focus-visible,.upload:focus-within{outline:3px solid #34a694;outline-offset:1px}
+textarea{width:100%;display:block;resize:vertical;min-height:205px;height:236px;white-space:pre;overflow:auto;border:0;padding:18px 16px;background:#fcfefc;color:#173e3f;font:14px/1.75 var(--mono);tab-size:2}
+textarea:focus-visible{outline-offset:-3px}.actions{margin:16px 0 24px;flex-wrap:wrap}.actions label{display:flex;align-items:center;gap:7px;font-size:14px}
+input[type=checkbox]{accent-color:var(--leaf);height:16px;width:16px}.main{background:var(--leaf);color:#fff;border:0;padding:12px 22px}.main:hover{background:#104e47}.main span{padding-left:12px}
+.reportbar{padding:22px 24px;flex-wrap:wrap}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.7px;color:var(--muted);font-weight:700}
+.issue{display:grid;grid-template-columns:100px minmax(120px,1fr) minmax(150px,1.3fr);gap:12px;padding:13px 24px;border-top:1px solid var(--line);align-items:center;overflow-wrap:anywhere}
+.issue span:first-child{font-weight:650;font-size:13px;color:var(--error)}.issue.warning span:first-child{color:#855200}.issue code{font:13px/1.5 var(--mono)}
+#cases{padding:20px 24px;border-top:1px solid var(--line)}#cases p{font-size:14px}.overflow{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font:13px/1.4 var(--mono);margin-top:15px;white-space:nowrap}
+th,td{padding:11px 13px;border-bottom:1px solid #e6eeea}th{background:#edf5f0;color:#395d56;font:600 13px system-ui}
+td:last-child{color:var(--leaf);font:600 13px system-ui}.missing{background:#fff5f0}.missing td:last-child{color:var(--error)}
+footer{color:var(--muted);font-size:12px;padding:24px 0 36px;flex-wrap:wrap}
+@media(max-width:730px){.editors{grid-template-columns:1fr}.intro{margin:24px 0 16px;gap:16px}.presets label{width:100%}.bar{height:61px}.logo{font-size:19px;gap:6px}.local{font-size:11px}
+textarea{font-size:13px;height:185px;min-height:135px}.toolbar{padding:10px 12px;gap:8px}.issue{grid-template-columns:1fr;gap:5px;padding:14px 16px}.reportbar,#cases{padding:16px}
+.actions{gap:16px}.main{flex:1;min-width:130px}.actions label{font-size:13px}h2{font-size:21px}.wrap{width:93%}}

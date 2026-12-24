@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>PluralDelta · Translation checker</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<!-- LICENSE -->
+<header><div class="wrap bar">
+  <div class="logo"><svg width="35" height="34" viewBox="0 0 36 34" aria-hidden="true">
+    <path d="M2 30 18 2 34 30Z" stroke="#0b6960" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+    <path d="M12 30 22.9 11" stroke="#0b6960" stroke-width="3.5"/><circle fill="#db6135" cx="28" cy="5" r="4"/>
+  </svg>PluralDelta</div>
+  <span class="local"><i></i>Offline · Files stay here</span>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div><h1>Check your translations</h1><p>Compare i18next JSON and find the counts that reveal missing forms.</p></div>
+    <div class="presets"><label for="preset">Load example</label>
+      <select id="preset">
+        <option value="fr-incomplete">French · with errors</option>
+        <option value="fr">French · corrected</option>
+        <option value="ar">Arabic · six forms</option>
+        <option value="ja">Japanese · one form</option>
+      </select>
+      <button type="button" id="load">Load</button>
+    </div>
+  </div>
+  <section class="editors" aria-label="Translation files">
+    <article>
+      <div class="toolbar"><label for="source">Source</label><input id="from" aria-label="Source language tag" spellcheck="false" value="en" maxlength="45">
+        <label class="upload">Open JSON<input type="file" id="leftfile" accept=".json,application/json"></label></div>
+      <textarea id="source" aria-label="Source JSON" spellcheck="false" autocapitalize="off"></textarea>
+    </article>
+    <article>
+      <div class="toolbar"><label for="target">Translation</label><input id="to" aria-label="Target language tag" spellcheck="false" value="fr" maxlength="45">
+        <label class="upload">Open JSON<input type="file" id="rightfile" accept=".json,application/json"></label></div>
+      <textarea id="target" aria-label="Translation JSON" spellcheck="false" autocapitalize="off"></textarea>
+    </article>
+  </section>
+  <div class="actions"><label><input type="checkbox" id="literal"> Treat suffixes as plain keys</label>
+    <button type="button" class="main" id="check">Run check <span aria-hidden="true">→</span></button>
+  </div>
+  <section class="result" aria-labelledby="summary">
+    <div class="reportbar">
+      <div><div class="eyebrow" id="pair">Report</div><h2 id="summary" aria-live="polite">Ready</h2></div>
+      <button type="button" id="save" disabled>Export JSON ↓</button>
+    </div>
+    <div id="problems"></div>
+    <div id="cases" hidden>
+      <h3>Counts to test</h3>
+      <p>Each row shows one count that selects this combination of forms. A missing form can trigger fallback.</p>
+      <div class="overflow"><table><thead><tr><th>Count</th><th>Source key</th><th>Target key</th><th>Forms</th></tr></thead><tbody id="rows"></tbody></table></div>
+    </div>
+  </section>
+  <footer>PluralDelta 0.1.0 <span>Rules come from this browser’s Intl.PluralRules. Review wording with a fluent speaker.</span></footer>
+</main>
+<script type="module">/* SCRIPT */</script>
+</body>
+</html>
