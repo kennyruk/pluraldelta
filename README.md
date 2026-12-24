@@ -1,5 +1,7 @@
 # PluralDelta
 
+**[Try PluralDelta in your browser](https://pluraldelta.vercel.app/)** · No installation required. Your translation files stay on your device.
+
 [![Tests on Windows and Linux](https://github.com/kennyruk/pluraldelta/actions/workflows/test.yml/badge.svg)](https://github.com/kennyruk/pluraldelta/actions/workflows/test.yml) · [MIT](LICENSE) · Node.js 20+ · Zero runtime dependencies
 
 **Which count breaks a translation?** PluralDelta checks i18next JSON v4 catalogs and gives you numbers to reproduce missing forms in your app. Use it in a terminal, in CI, through the JavaScript API, or in an offline browser window.
@@ -14,6 +16,10 @@ English and French can both have `messages_one` and `messages_other`. A key diff
 | 1,000,000 | `messages_other` | **`messages_many`** |
 
 ## Try it in a minute
+
+The [live demo](https://pluraldelta.vercel.app/) opens with three errors in the French example. Check the missing form at 1,000,000 and the renamed placeholder. Select **French · corrected** and click **Load** to see all checks pass.
+
+To run the same example locally, use these commands.
 
 ```sh
 git clone https://github.com/kennyruk/pluraldelta.git
