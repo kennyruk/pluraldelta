@@ -1,0 +1,6 @@
+{
+  "inbox": {
+    "title": "ようこそ、{{name}}さん！",
+    "messages_other": "{{folder}} にメッセージが {{count}} 件あります"
+  }
+}

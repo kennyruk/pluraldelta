@@ -1,0 +1,8 @@
+{
+  "inbox": {
+    "title": "Bienvenue, {{name}} !",
+    "messages_one": "{{count}} message dans {{folder}}",
+    "messages_many": "{{count}} de messages dans {{folder}}",
+    "messages_other": "{{count}} messages dans {{folder}}"
+  }
+}

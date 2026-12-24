@@ -1,0 +1,11 @@
+{
+  "inbox": {
+    "title": "مرحبًا، {{name}}!",
+    "messages_zero": "لا رسائل في {{folder}}",
+    "messages_one": "رسالة واحدة في {{folder}}",
+    "messages_two": "رسالتان في {{folder}}",
+    "messages_few": "{{count}} رسائل في {{folder}}",
+    "messages_many": "{{count}} رسالة في {{folder}}",
+    "messages_other": "{{count}} رسالة في {{folder}}"
+  }
+}

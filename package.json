@@ -1,0 +1,21 @@
+{
+  "name": "@kennyruk/pluraldelta",
+  "version": "0.1.0",
+  "description": "Find i18next translation gaps and generate counts that reproduce them across locales.",
+  "license": "MIT",
+  "author": "Kenny Rukundo (https://github.com/kennyruk)",
+  "repository": { "type": "git", "url": "git+https://github.com/kennyruk/pluraldelta.git" },
+  "bugs": "https://github.com/kennyruk/pluraldelta/issues",
+  "keywords": ["i18next", "i18n", "plural-rules", "localization", "testing", "cldr"],
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "types": "./index.d.ts",
+  "bin": { "pluraldelta": "./bin/pluraldelta.js" },
+  "files": ["bin", "index.js", "index.d.ts", "examples"],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/pluraldelta.js examples/en.json examples/fr.json examples/ar.json --probes",
+    "build": "node web/build.js"
+  }
+}
